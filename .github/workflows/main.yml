@@ -4,10 +4,10 @@ on:
   push:
     branches: [ main ]
 
-  jobs:
-    disable:
-       runs-on: ubuntu-latest
+jobs:
+  disable:
+    runs-on: ubuntu-latest
 
-      steps:
-        - name: DD
-          run: echo "disable workflow"
+    steps:
+      - name: DD
+        run: echo "disable workflow"
